@@ -33,9 +33,22 @@ My technical background includes AWS, Azure, Kubernetes, Docker, Terraform, Ansi
 
 ## After hours
 
-I build software for fun. These are some of the independent projects I work on outside my professional role.
+A few things I build for fun.
 
-- <img src="https://avatars.githubusercontent.com/u/256529838?s=64&amp;u=4292c813c9ff7489e4d3dc4417d7afe1b10f39a3&amp;v=4" width="22" alt=""/> **[Shoo](https://buildforpeople.dev/p/shoo)** – a community fly and mosquito map. [GitHub](https://github.com/shooapp) · [![Listed on BuildForPeople](https://buildforpeople.dev/badge/shoo.svg)](https://buildforpeople.dev/p/shoo)
-- <img src="https://avatars.githubusercontent.com/u/352167677?s=64&amp;u=d1e1cfbd204f761f638453b6ed0805f6bc1bcdbd&amp;v=4" width="22" alt=""/> **[Quokatooo](https://github.com/quokatooo)** – AI creativity connected to places. [Google Play](https://play.google.com/store/apps/details?id=au.quokatooo.app)
-- <img src="https://avatars.githubusercontent.com/u/246040380?s=64&amp;u=2b2db6cf5fbc6e44a163975e684b22361c747b13&amp;v=4" width="22" alt=""/> **[AionQA](https://aionqa.com/)** – AI-assisted QA and monitoring. [GitHub](https://github.com/aionqa)
-- <img src="assets/locallens.svg" width="22" alt=""/> **LocalLens** – a local photo and video catalogue with AI-assisted media search (in development).
+<table>
+  <tr>
+    <td align="center" width="56"><img src="https://avatars.githubusercontent.com/u/256529838?s=96&amp;u=4292c813c9ff7489e4d3dc4417d7afe1b10f39a3&amp;v=4" width="40" height="40" alt="Shoo"/></td>
+    <td><strong><a href="https://buildforpeople.dev/p/shoo">Shoo</a></strong><br/>Community fly and mosquito map.</td>
+    <td align="center" width="145"><a href="https://github.com/shooapp">GitHub</a><br/><a href="https://buildforpeople.dev/p/shoo"><img src="https://buildforpeople.dev/badge/shoo.svg" width="120" alt="Listed on BuildForPeople"/></a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://avatars.githubusercontent.com/u/352167677?s=96&amp;u=d1e1cfbd204f761f638453b6ed0805f6bc1bcdbd&amp;v=4" width="40" height="40" alt="Quokatooo"/></td>
+    <td><strong><a href="https://github.com/quokatooo">Quokatooo</a></strong><br/>AI creativity connected to places.</td>
+    <td align="center"><a href="https://play.google.com/store/apps/details?id=au.quokatooo.app">Google Play</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/locallens.svg" width="40" height="40" alt="LocalLens"/></td>
+    <td><strong>LocalLens</strong><br/>Local photo and video catalogue with AI-assisted media search.</td>
+    <td align="center"><em>In development</em></td>
+  </tr>
+</table>
