@@ -10,4 +10,4 @@ Shoo is one of several independent software projects I develop outside my profes
 
 Creator of Shoo, a community-powered fly and mosquito map.
 
-[![Listed on BuildForPeople](https://buildforpeople.dev/badge/shoo.svg)](https://buildforpeople.dev/p/shoo)\n
+[![Listed on BuildForPeople](https://buildforpeople.dev/badge/shoo.svg)](https://buildforpeople.dev/p/shoo)
