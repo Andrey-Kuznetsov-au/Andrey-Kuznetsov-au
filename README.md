@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### Shoo: Fly & Mosquito Map
+
+[![Listed on BuildForPeople](https://buildforpeople.dev/badge/shoo.svg)](https://buildforpeople.dev/p/shoo)
