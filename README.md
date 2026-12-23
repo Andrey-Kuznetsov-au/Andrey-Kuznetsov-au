@@ -1,4 +1,4 @@
-# Andrey Kuznetsov (aka qzaki)
+# Andrey Kuznetsov
 
 Technology leader, cloud architect and hands-on engineer with around 20 years of experience in IT, including more than a decade in technology leadership. My focus is cloud architecture, DevOps, SRE, platform engineering, automation, security and AI-enabled products.
 
