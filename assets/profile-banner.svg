@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+<title id="title">Andrey Kuznetsov | Technology leader, engineer, product builder</title><desc id="desc">A blue-green gradient portfolio banner with abstract circuit lines.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091526"/><stop offset="1" stop-color="#124b54"/></linearGradient><linearGradient id="accent"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs>
+<rect width="1000" height="250" rx="22" fill="url(#bg)"/>
+<g opacity=".16" stroke="#77e3e1" fill="none" stroke-width="2">
+<path d="M640 0v41h82v45h104v56h174M690 250v-41h78v-42h90v-43h142M803 0v55h98v46h99"/><circle cx="722" cy="86" r="5" fill="#77e3e1"/><circle cx="768" cy="167" r="5" fill="#77e3e1"/><circle cx="901" cy="101" r="5" fill="#77e3e1"/>
+</g><rect x="53" y="47" width="8" height="140" rx="4" fill="url(#accent)"/>
+<text x="83" y="62" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#6ee7d4">BUILD · LEAD · ENGINEER</text>
+<text x="80" y="119" font-family="Arial, sans-serif" font-size="49" font-weight="700" fill="#f8fafc">Andrey Kuznetsov</text>
+<text x="83" y="155" font-family="Arial, sans-serif" font-size="24" fill="#d0e9ed">Technology leader. Engineer. Product builder.</text>
+<text x="83" y="188" font-family="Arial, sans-serif" font-size="16" fill="#a6c9d4">Cloud  /  SRE  /  Platform engineering  /  AI</text>
+<g transform="translate(817 76)"><rect width="125" height="104" rx="20" fill="#0a2634" stroke="#4aa5a5" stroke-width="1.5"/><path d="M44 34 25 52l19 18m37-36 19 18-19 18M69 27 55 77" fill="none" stroke="#5eead4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
