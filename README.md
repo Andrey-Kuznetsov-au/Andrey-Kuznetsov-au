@@ -1,20 +1,13 @@
 # Andrey Kuznetsov (aka qzaki)
 
-<!--
-**qzaki/qzaki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technology leader, cloud architect and hands-on engineer with around 20 years of experience in IT, including more than a decade in technology leadership. My focus is cloud architecture, DevOps, SRE, platform engineering, automation, security and AI-enabled products.
 
-Here are some ideas to get you started:
+### Independent projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Shoo is one of several independent software projects I develop outside my professional work. I enjoy building practical products, exploring new technologies and turning ideas into working applications.
 
 ### Shoo: Fly & Mosquito Map
 
-[![Listed on BuildForPeople](https://buildforpeople.dev/badge/shoo.svg)](https://buildforpeople.dev/p/shoo)
+Creator of Shoo, a community-powered fly and mosquito map.
+
+[![Listed on BuildForPeople](https://buildforpeople.dev/badge/shoo.svg)](https://buildforpeople.dev/p/shoo)\n
